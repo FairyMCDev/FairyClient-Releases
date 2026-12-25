@@ -1,6 +1,8 @@
-# FairyClient 1.3.3
+# FairyClient 1.3.4
 
-[官网下载](https://www.fairymc.cn/downloads) · [GitHub 发布页](https://github.com/FairyMCDev/FairyClient-Releases/releases/tag/v1.3.3)
+[官网下载](https://www.fairymc.cn/downloads) · [GitHub 发布页](https://github.com/FairyMCDev/FairyClient-Releases/releases/tag/v1.3.4)
+
+本版修复了 NeoForge 1.21.11 进服时偶发的断开。使用旧版 NeoForge 1.21.11 的玩家请升级完整包，自动资源更新不会替换模组。
 
 选择 Fabric 或 NeoForge 的 Windows x64 完整包，解压到新目录后运行 PCL-Fairylands.exe。两个包均预装 Minecraft 1.21.11、26.2 和 26.3，默认选择 1.21.11。已有账号和存档请提前备份。
 
@@ -10,15 +12,15 @@ Esc 打开原版暂停菜单。按 R 打开客户端设置，输入 /hub 返回�
 
 | 加载器 | 完整包 | 大小 | 许可及启动器修改源码 |
 | --- | --- | --- | --- |
-| Fabric | [下载 Windows x64](https://github.com/FairyMCDev/FairyClient-Releases/releases/download/v1.3.3/PCL-Fairylands-Fabric-1.21.11-1.3.3-Windows-x64.zip) | 1001.5 MiB | [查看说明](docs/third-party-notices-1.3.3-fabric.html) |
-| NeoForge | [下载 Windows x64](https://github.com/FairyMCDev/FairyClient-Releases/releases/download/v1.3.3/PCL-Fairylands-NeoForge-1.21.11-1.3.3-Windows-x64.zip) | 1111.1 MiB | [查看说明](docs/third-party-notices-1.3.3-neoforge.html) |
+| Fabric | [下载 Windows x64](https://github.com/FairyMCDev/FairyClient-Releases/releases/download/v1.3.4/PCL-Fairylands-Fabric-1.21.11-1.3.4-Windows-x64.zip) | 1001.5 MiB | [查看说明](docs/third-party-notices-1.3.4-fabric.html) |
+| NeoForge | [下载 Windows x64](https://github.com/FairyMCDev/FairyClient-Releases/releases/download/v1.3.4/PCL-Fairylands-NeoForge-1.21.11-1.3.4-Windows-x64.zip) | 1111.1 MiB | [查看说明](docs/third-party-notices-1.3.4-neoforge.html) |
 
-旧版用户需先升级一次完整客户端。单独的 Fairylands.zip 用于资源更新。两个 client-index 清单带有签名。独立 Mod 文件只适用于对应游戏版本和加载器。配置更新保留个人按键、画质和手动停用资源包的选择。
+单独的 Fairylands.zip 用于资源更新。两个 client-index 清单带有签名。独立 Mod 文件只适用于对应游戏版本和加载器。配置更新保留个人按键、画质和手动停用资源包的选择。
 
 ## 完整包 SHA-256
 
-- Fabric 用 `3e306f137aedbb100c7045bb223418d82c1f18fc97b0d5172f84fc678d0fcfc4`
+- Fabric 用 `c14f2b898aa34b5d4c3ea0dbd294bb8f465099d068490cbdc5ae29652e791278`
 
-- NeoForge 用 `d5b3e096a8eec351be3a5881a087a5034b095d3004ed9fa757ab258460d5a40f`
+- NeoForge 用 `4117d896a1d704db7be84987425a568047f2fe9739ef390710232d28f984d600`
 
 PCL 原作者为龙腾猫跃。Fairylands 使用 PCL 第三方美化版。Fairylandsmod 自有部分适用[专有使用许可](LICENSE)，第三方组件保留各自许可。
