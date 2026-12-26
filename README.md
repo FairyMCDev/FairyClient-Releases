@@ -2,7 +2,7 @@
 
 [官网下载](https://www.fairymc.cn/downloads) · [GitHub 发布页](https://github.com/FairyMCDev/FairyClient-Releases/releases/tag/v1.3.5)
 
-本次更新合入周年资源与 8 套免费元旦铭牌和气泡。登录服与大厅完成更新后，在主大厅、周年大厅或周年博物馆输入 /cosmeticshop decor，选择「元旦 · 跨年」或「元旦 · 迎新」即可穿戴。元旦素材由水豚像素工作室制作，授权声明随资源包保留。
+
 
 已经在使用 1.3.4 的玩家可等待启动器后台下载完成后重启游戏。本次沿用 Fairylandsmod 1.3.4。更早版本的 NeoForge 1.21.11 玩家请升级完整包。
 
